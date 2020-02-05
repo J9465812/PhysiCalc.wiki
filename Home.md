@@ -6,7 +6,7 @@ PhysiCalc is a calculator designed for physicists. It has numerous features, inc
 
 ## The Basics
 
-
+[Getting Started](https://github.com/J9465812/PhysiCalc/wiki/Getting-Started)
 
 
 
