@@ -2,12 +2,29 @@
 
 ### Version 1.1
 
+* Locks
+* Separate Constants from Labels
+* Sort List Output
+
 ### Version 1.2
+
+* Formulas
+* Fractional Exponents
+* Moles Unit
+
+## Version 1.3
+
+* Save/Load Formulas and Constants
+
+### Version 2.0
+
+* Array Manipulation
 
 ## Future Plans
 
 These are planned features that haven't been assigned to any specific version.
 
-* Array Manipulation
-* Formulas
-* Locks
+* Vector Mathematics
+* UI (?)
+* Trigonometry
+* Angle Units
