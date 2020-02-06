@@ -13,6 +13,7 @@
 * Formulas
 * Fractional Exponents
 * Moles Unit
+* Greek Character Shortcuts
 
 ### Version 1.3
 
