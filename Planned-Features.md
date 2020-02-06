@@ -5,6 +5,8 @@
 * Locks
 * Separate Constants from Labels
 * Sort List Output
+* List Units
+* Finish Unit Descriptions
 
 ### Version 1.2
 
