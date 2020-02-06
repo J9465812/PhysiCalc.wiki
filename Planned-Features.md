@@ -12,11 +12,11 @@
 * Fractional Exponents
 * Moles Unit
 
-## Version 1.3
+### Version 1.3
 
 * Save/Load Formulas and Constants
 
-### Version 2.0
+## Version 2.0
 
 * Array Manipulation
 
