@@ -28,8 +28,6 @@ As mentioned previously, exponentiation is treated differently than other operat
 
 Ex: Type **5 ^2**. This will square 5 and output 25. Now type **0.5 ^3**. This will cube 0.25, giving 0.125.
 
-That's it for this quick guide, if you want to know more, there are several other pages with information on other, more specific topics.
-
 ### Uncertainty
 
 Uncertainty is a measure of how accurate you believe your measurement is. It is usually expressed as a range above and below a center value. For example, **5.5±0.5** means that you are certain that the value lies between 5 and 6. In PhysiCalc, numbers are written in the same way except the **±** character can be replaced with **+-** since it is not on most keyboards.
@@ -74,3 +72,10 @@ Units can be multiplied and divided with each other to create new units. For exa
 Some derived units are so common that they are given their own name and abbreviation. One example of such a unit is a Newton (N), which is equivalent to kgm/s^2. If the result of a calculation can be expressed using such a unit, it will be done so automatically.
 
 If you need a measurement in specific units. You can use the "in" keyword: **1m/s in mi/hr** will convert 1 meter per second into miles per hour. You can only convert to a unit that denotes the same type of quantity. Trying to do otherwise results in the calculator giving an error message.
+
+### Number formatting
+
+We have already discussed several different aspects of forming numbers in PhysiCalc. Now we need to put them all together to create a full value.
+
+In PhysiCalc, numbers can be formatted in many different ways, but the all have several things in common:
+* A value: This is a number that, as the name suggests, 
