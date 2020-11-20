@@ -4,9 +4,9 @@ PhysiCalc is a calculator designed for physicists. It has numerous features, inc
 
 ### Resources
 
-* [Tutorials](https://github.com/J9465812/PhysiCalc/wiki/Tutorial)
-* Command and Keyword Reference
-* [Planned Features](https://github.com/J9465812/PhysiCalc/wiki/Planned-Features)
+* **[Tutorials](https://github.com/J9465812/PhysiCalc/wiki/Tutorial)**
+* **Command and Keyword Reference**
+* **[Planned Features](https://github.com/J9465812/PhysiCalc/wiki/Planned-Features)**
 
 
 
