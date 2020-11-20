@@ -1,8 +1,8 @@
 **[Homepage](https://github.com/J9465812/PhysiCalc/wiki)**
 
 ### Resources
-[Tutorial](https://github.com/J9465812/PhysiCalc/wiki/Tutorial)
+**[Tutorial](https://github.com/J9465812/PhysiCalc/wiki/Tutorial)**
 
-Reference
+**Reference**
 
-[Planned Features](https://github.com/J9465812/PhysiCalc/wiki/Planned-Features)
+**[Planned Features](https://github.com/J9465812/PhysiCalc/wiki/Planned-Features)**
