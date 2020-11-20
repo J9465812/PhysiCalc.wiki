@@ -1,13 +1,5 @@
 ## Planned Versions
 
-### Version 1.1
-
-* Locks (Done)
-* Separate Constants from Labels (Done)
-* Sort List Output (Done)
-* List Units Command (Done)
-* Finish Unit Descriptions (Done)
-
 ### Version 1.2
 
 * Formulas
@@ -21,7 +13,7 @@
 
 * Save/Load Formulas and Constants
 
-## Version 2.0
+### Version 2.0
 
 * Array Manipulation
 
@@ -33,3 +25,13 @@ These are planned features that haven't been assigned to any specific version.
 * UI (?)
 * Trigonometry
 * Angle Units
+
+## Version History
+
+### Version 1.1
+
+* Locks
+* Separate Constants from Labels
+* Sort List Output
+* List Units Command
+* Finish Unit Descriptions
