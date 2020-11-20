@@ -3,6 +3,7 @@
 ### Version 1.1.1
 
 * Prevent locks and labels with the same name
+* Prevent label/lock names with other meanings i.e. "x" or "ans"
 * clear command will clear locks
 
 ### Version 1.2
