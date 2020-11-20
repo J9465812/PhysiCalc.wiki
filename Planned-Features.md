@@ -3,10 +3,10 @@
 ### Version 1.1
 
 * Locks
-* Separate Constants from Labels (Done)
-* Sort List Output (Done)
-* List Units Command (Done)
-* Finish Unit Descriptions (Done)
+* Separate Constants from Labels
+* Sort List Output
+* List Units Command
+* Finish Unit Descriptions
 
 ### Version 1.2
 
