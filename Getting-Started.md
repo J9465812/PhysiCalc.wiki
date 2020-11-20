@@ -16,4 +16,4 @@ While typing an expression, the output of one operation can be the operand of an
 
 As mentioned previously, exponentiation is treated differently than other operations. This is because they are treated as unary operators, which only take one operand. To exponentiate in PhysiCalc, type the operand followed by the carrot symbol **IMMEDIATELY** (no space) followed by the exponent. Only integer exponents are supported.
 
-Ex: Type **5 ^2**. This will square 5 and output 25. Now type **0.5 ^3**. This will cube 0.25, giving 0.125.
+**Example:** Type **5 ^2**. This will square 5 and output 25. Now type **0.5 ^3**. This will cube 0.25, giving 0.125.
