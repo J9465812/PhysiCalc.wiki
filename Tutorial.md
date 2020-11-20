@@ -12,5 +12,5 @@ An outdated version of this guide can be found inside the program itself. This w
 * The Ans Keyword
 
 ## Advanced
-### Labels
-### Locks
+* Labels
+* Locks
