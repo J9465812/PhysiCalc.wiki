@@ -14,6 +14,7 @@
 * Fractional Exponents
 * Moles Unit
 * Greek Character Shortcuts
+* Exit Command
 
 ### Version 1.3
 
