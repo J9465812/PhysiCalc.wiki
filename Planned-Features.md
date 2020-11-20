@@ -1,10 +1,13 @@
 ## Planned Versions
 
+### Version 1.1.1
+
+* Prevent locks and labels with the same name
+* clear command will clear locks
+
 ### Version 1.2
 
 * Formulas
-* Fractional Exponents
-* Moles Unit
 * Greek Character Shortcuts
 * Exit Command
 * Remove Unwieldy In-App Help
@@ -12,6 +15,8 @@
 ### Version 1.3
 
 * Save/Load Formulas and Constants
+* Fractional Exponents
+* Moles Unit
 
 ### Version 2.0
 
