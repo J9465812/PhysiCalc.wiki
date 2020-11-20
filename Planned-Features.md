@@ -5,6 +5,7 @@
 * Prevent locks and labels with the same name
 * Prevent label/lock names with other meanings i.e. "x" or "ans"
 * clear command will clear locks
+* replace plus/minus character with plus and minus characters
 
 ### Version 1.2
 
