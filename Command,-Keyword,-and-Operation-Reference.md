@@ -27,5 +27,5 @@ Operation | Symbol(s) | Operands | Result
 Addition | + | 2 | The sum of the two operands.
 Subtraction | - | 2 | The first operand minus the second.
 Multiplication | * or x | 2 | The product of the two operands.
-Division | * | 2 | The first operand divided by the second.
+Division | / | 2 | The first operand divided by the second.
 Exponentiation | ^(n) | 1 | The operand raised to the power of n.
