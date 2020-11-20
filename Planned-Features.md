@@ -2,7 +2,7 @@
 
 ### Version 1.1
 
-* Locks
+* Locks (Done)
 * Separate Constants from Labels (Done)
 * Sort List Output (Done)
 * List Units Command (Done)
