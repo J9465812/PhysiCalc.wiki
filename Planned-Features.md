@@ -15,6 +15,7 @@
 * Moles Unit
 * Greek Character Shortcuts
 * Exit Command
+* Remove Unwieldy In-App Help
 
 ### Version 1.3
 
