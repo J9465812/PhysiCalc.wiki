@@ -12,10 +12,10 @@
 * Greek Character Shortcuts
 * Exit Command
 * Remove Unwieldy In-App Help
+* Save/Load Formulas and Constants
 
 ### Version 1.3
 
-* Save/Load Formulas and Constants
 * Fractional Exponents
 * Moles Unit
 
