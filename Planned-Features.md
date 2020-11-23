@@ -2,10 +2,11 @@
 
 ### Version 1.1.1
 
-* Prevent locks and labels with the same name
-* Prevent label/lock names with other meanings i.e. "x" or "ans"
-* clear command will clear locks
+* Prevent locks and labels with the same name (Done)
+* Prevent label/lock names with other meanings i.e. "x" or "ans" (Done)
+* clear command will clear locks (Done)
 * Replace plus/minus character with plus and minus characters (Done)
+* Create a Windows .msi installer 
 
 ### Version 1.2
 
