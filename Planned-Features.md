@@ -6,7 +6,7 @@
 * Prevent label/lock names with other meanings i.e. "x" or "ans" (Done)
 * clear command will clear locks (Done)
 * Replace plus/minus character with plus and minus characters (Done)
-* Create a Windows .msi installer 
+* Create a Windows installer 
 
 ### Version 1.2
 
