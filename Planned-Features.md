@@ -6,8 +6,8 @@
 * Prevent label/lock names with other meanings i.e. "x" or "ans" (Done)
 * clear command will clear locks (Done)
 * Replace plus/minus character with plus and minus characters (Done)
-* Remove unwieldy in-app help and replace with link to this wiki
-* Create a Windows installer 
+* Remove unwieldy in-app help and replace with link to this wiki (Done)
+* Create a Windows installer  (Done)
 
 ### Version 1.2
 
