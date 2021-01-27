@@ -6,6 +6,7 @@
 * Prevent label/lock names with other meanings i.e. "x" or "ans" (Done)
 * clear command will clear locks (Done)
 * Replace plus/minus character with plus and minus characters (Done)
+* Remove unwieldy in-app help and replace with link to this wiki
 * Create a Windows installer 
 
 ### Version 1.2
@@ -13,7 +14,6 @@
 * Formulas
 * Greek Character Shortcuts
 * Exit Command
-* Remove Unwieldy In-App Help
 * Save/Load Formulas and Constants
 
 ### Version 1.3
