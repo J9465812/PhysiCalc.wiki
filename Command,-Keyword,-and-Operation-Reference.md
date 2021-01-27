@@ -1,6 +1,6 @@
 ## Commands
 
-Commands can be type individually. They perform functions other than simply evaluating expressions.
+Commands can be typed individually. They perform functions other than simply evaluating expressions.
 
 Command | Description | Example | output
 --- | --- | --- | ---
