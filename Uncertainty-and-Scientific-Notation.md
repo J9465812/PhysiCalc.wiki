@@ -4,7 +4,7 @@ Uncertainty and scientific notation are tools used by physicists to express thei
 
 Uncertainty is a measure of how accurate you believe your measurement is. It is usually expressed as a range above and below a center value. For example, **5.5±0.5** means that you are certain that the value lies between 5 and 6. In PhysiCalc, numbers are written in the same way except the **±** character can be replaced with **+-** since it is not on most keyboards.
 
-Uncertainty is propagated during calculations, so any values calculated from uncertain will have an uncertainty that represents the uncertainty in your initial values.
+Uncertainty is propagated during calculations, so any values calculated from other uncertain values will have an uncertainty that represents the uncertainty in your initial values.
 
 For those of you interested in the math, the uncertainties of sums and differences are simply the sums of the uncertainties of the operands. For multiplication and division, the uncertainties are converted into percentages and then added and converted back for the final uncertainties. The uncertainty of the result of an exponentiation is the percent uncertainty of the operand multiplied by the exponent.
 
