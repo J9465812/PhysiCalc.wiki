@@ -1,14 +1,5 @@
 ## Planned Versions
 
-### Version 1.1.1
-
-* Prevent locks and labels with the same name (Done)
-* Prevent label/lock names with other meanings i.e. "x" or "ans" (Done)
-* clear command will clear locks (Done)
-* Replace plus/minus character with plus and minus characters (Done)
-* Remove unwieldy in-app help and replace with link to this wiki (Done)
-* Create a Windows installer  (Done)
-
 ### Version 1.2
 
 * Formulas
@@ -43,3 +34,12 @@ These are planned features that haven't been assigned to any specific version.
 * Sort List Output
 * List Units Command
 * Finish Unit Descriptions
+
+### Version 1.1.1
+
+* Prevent locks and labels with the same name
+* Prevent label/lock names with other meanings i.e. "x" or "ans"
+* clear command will clear locks
+* Replace plus/minus character with plus and minus characters
+* Remove unwieldy in-app help and replace with link to this wiki
+* Create a Windows installer
