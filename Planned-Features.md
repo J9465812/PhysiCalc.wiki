@@ -4,17 +4,20 @@
 
 * Formulas
 * Greek Character Shortcuts
-* Exit Command
-* Save/Load Formulas and Constants
+* Exit Command (Done)
 
 ### Version 1.3
 
 * Fractional Exponents
 * Moles Unit
 
-### Version 2.0
+### Version 1.4
 
 * Array Manipulation
+
+### Version 2.0
+
+* Save/Load Formulas and Constants
 
 ## Future Plans
 
