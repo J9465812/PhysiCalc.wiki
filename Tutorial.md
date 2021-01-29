@@ -1,6 +1,6 @@
 This page contains a comprehensive guide to using PhysiCalc, starting from the very basics and moving up to the most advanced parts of the program.
 
-An outdated version of this guide can be found inside the program itself. This will be removed in Version 1.1.1.
+Note: Versions of PhysiCalc prior to 1.1.1 contain an outdated version of this wiki.
 
 ## The Basics
 
