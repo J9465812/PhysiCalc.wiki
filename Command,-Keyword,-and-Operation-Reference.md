@@ -4,7 +4,7 @@ Commands can be typed individually. They perform functions other than simply eva
 
 Command | Description | Example | output
 --- | --- | --- | ---
-list `values\|constants\|units` | Lists the specifies things including their values/descriptions. | list values | 
+list `labels\|constants\|units` | Lists the specifies things including their values/descriptions. | list values | 
 `label` is `expression` | Evaluates `expression` and stores the value under `label`. Also prints out the result. | flux is 3T | 3.0±0.0 T
 clear `label` | Removes the value associated with `label` if it exists. | clear flux | Deleted Value.
 `expression` in `units` | Evaluates `expression` and prints the result converted into `units` | 1m/s in mi/hr | 2.2369362920544025±0.0 mi/hr
